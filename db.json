@@ -1,0 +1,25 @@
+{
+  "user": {
+    "name": "joe",
+    "password": "password"
+  },
+  "types": [
+    "Creative",
+    "Hardworking",
+    "Smart"
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Joe rodrigo"
+    },
+    {
+      "name": "UpdatedJoe",
+      "id": "2"
+    },
+    {
+      "id": 3,
+      "name": "joe 3"
+    }
+  ]
+}
